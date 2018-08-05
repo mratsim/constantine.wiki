@@ -1,5 +1,3 @@
-# Constant-time arithmetics
-
 ## Context
 
 Recent high-profile vulnerabilities in RSA (Cache-bleed), [AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf), [ECDSA](https://eprint.iacr.org/2011/232.pdf) involved [side-channel attacks](https://en.wikipedia.org/wiki/Side-channel_attack). Most often those attacks were carried by [timing the difference of execution time](https://en.wikipedia.org/wiki/Timing_attack) depending on user supplied input to restrict private keys to a subset of a large theoretical range.
