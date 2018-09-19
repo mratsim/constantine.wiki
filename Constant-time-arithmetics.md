@@ -2,6 +2,10 @@
 
 Recent high-profile vulnerabilities in RSA (Cache-bleed), [AES](https://cr.yp.to/antiforgery/cachetiming-20050414.pdf), [ECDSA](https://eprint.iacr.org/2011/232.pdf) involved [side-channel attacks](https://en.wikipedia.org/wiki/Side-channel_attack). Most often those attacks were carried by [timing the difference of execution time](https://en.wikipedia.org/wiki/Timing_attack) depending on user supplied input to restrict private keys to a subset of a large theoretical range.
 
+### Concrete non-crypto example
+
+You can read Twitter blogpost of [Silhouette](https://blog.twitter.com/engineering/en_us/topics/insights/2018/twitter_silhouette.html), an innovative side-channel attack that uses timing differences between private and public profile on Twitter to determine your Twitter identity bypassing all Twitter and browsers cookies and cross-site mitigations.
+
 ## Prevention
 
 It is key that execution time does not depend at all on user supplied input. As cryptography rely in big integers computation, a constant time big int implementation is needed.
