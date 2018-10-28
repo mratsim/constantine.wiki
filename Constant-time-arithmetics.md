@@ -6,6 +6,8 @@ Recent high-profile vulnerabilities in RSA (Cache-bleed), [AES](https://cr.yp.to
 
 You can read Twitter blogpost of [Silhouette](https://blog.twitter.com/engineering/en_us/topics/insights/2018/twitter_silhouette.html), an innovative side-channel attack that uses timing differences between private and public profile on Twitter to determine your Twitter identity bypassing all Twitter and browsers cookies and cross-site mitigations.
 
+And another one exploiting the hardware Spectre vulnerability to [read each bit at an arbitrary memory location](http://www.numberworld.org/blogs/2018_6_16_avx_spectre/) in 5 lines of C.
+
 ## Prevention
 
 It is key that execution time does not depend at all on user supplied input. As cryptography rely in big integers computation, a constant time big int implementation is needed.
