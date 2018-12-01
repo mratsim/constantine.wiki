@@ -1,0 +1,2 @@
+- http://www.springeronline.com/sgw/cda/pageitems/document/cda_downloaddocument/0,11996,0-0-45-110359-0,00.pdf
+- http://www.hyperelliptic.org/EFD/
