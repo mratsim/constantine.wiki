@@ -36,6 +36,7 @@ The following resources gives much more information on challenges, guidelines an
 * https://bearssl.org/bigint.html
 * Finite Field Arithmetic: http://www.springeronline.com/sgw/cda/pageitems/document/cda_downloaddocument/0,11996,0-0-45-110359-0,00.pdf
 * Milagro Crypto White paper: http://docs.milagro.io/en/amcl/milagro-crypto-library-white-paper.html
+* CryptoJedi on avoiding Carries: https://cryptojedi.org/peter/data/pairing-20131122.pdf
 
 ## Testing/implementing constant-time
 
