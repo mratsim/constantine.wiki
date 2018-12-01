@@ -33,6 +33,8 @@ The following resources gives much more information on challenges, guidelines an
 * [Constant-time crypto best practice](https://cryptocoding.net/index.php/Coding_rules)
 * https://bearssl.org/constanttime.html
 * https://bearssl.org/ctmul.html
+* https://bearssl.org/bigint.html
+* Finite Field Arithmetic: http://www.springeronline.com/sgw/cda/pageitems/document/cda_downloaddocument/0,11996,0-0-45-110359-0,00.pdf
 
 ## Testing/implementing constant-time
 
