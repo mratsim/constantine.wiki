@@ -9,3 +9,5 @@
 - http://home.deib.polimi.it/pelosi/lib/exe/fetch.php?media=teaching:montgomery.pdf
 - https://eprint.iacr.org/2013/882.pdf (+20% vs Miracl/Milagro from the time on AVR 8-bit controller)
 - https://www.microsoft.com/en-us/research/wp-content/uploads/1996/01/j37acmon.pdf
+
+- Test vectors, last page of: https://www.researchgate.net/profile/JV_Mccanny/publication/4107322_Montgomery_modular_multiplication_architecture_for_public_key_cryptosystems/links/58778eda08ae6eb871d152b5/Montgomery-modular-multiplication-architecture-for-public-key-cryptosystems.pdf
