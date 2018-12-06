@@ -1,7 +1,7 @@
 - http://www.springeronline.com/sgw/cda/pageitems/document/cda_downloaddocument/0,11996,0-0-45-110359-0,00.pdf
 - https://cryptojedi.org/peter/data/pairing-20131122.pdf
 - http://www.hyperelliptic.org/EFD/
-
+- https://eprint.iacr.org/2017/437.pdf
 
 ## Montgomery Multiplication optimisation
 
