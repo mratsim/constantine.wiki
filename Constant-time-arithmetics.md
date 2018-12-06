@@ -38,6 +38,7 @@ The following resources gives much more information on challenges, guidelines an
 * https://bearssl.org/bigint.html
 * Milagro Crypto White paper: http://docs.milagro.io/en/amcl/milagro-crypto-library-white-paper.html
 * CryptoJedi on avoiding Carries: https://cryptojedi.org/peter/data/pairing-20131122.pdf
+* Apache Milagro-Crypto paper: https://eprint.iacr.org/2017/437.pdf
 
 ## Testing/implementing constant-time
 
