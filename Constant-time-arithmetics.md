@@ -8,6 +8,8 @@ You can read Twitter blogpost of [Silhouette](https://blog.twitter.com/engineeri
 
 And another one exploiting the hardware Spectre vulnerability to [read each bit at an arbitrary memory location](http://www.numberworld.org/blogs/2018_6_16_avx_spectre/) in 5 lines of C.
 
+And yet another one on TLS 1.2 and 1.3: https://www.cryptologie.net/article/461/the-9-lives-of-bleichenbachers-cat-new-cache-attacks-on-tls-implementations/
+
 ## Prevention
 
 It is key that execution time does not depend at all on user supplied input. As cryptography rely in big integers computation, a constant time big int implementation is needed.
