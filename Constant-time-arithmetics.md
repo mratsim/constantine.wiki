@@ -34,7 +34,7 @@ On some hardware, some primitive operations like multiplication are not constant
 
 The following resources gives much more information on challenges, guidelines and implementations of constant time arithmetics:
 
-* [Constant-time crypto best practice](https://cryptocoding.net/index.php/Coding_rules)
+* [Constant-time crypto best practice](https://github.com/veorq/cryptocoding)
 * https://bearssl.org/constanttime.html
 * https://bearssl.org/ctmul.html
 * https://bearssl.org/bigint.html
