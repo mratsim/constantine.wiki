@@ -7,7 +7,7 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
 ### Other examples
 
 - The Trusted Platform Module in all laptop is vulnerable to timing attacks: http://tpm.fail/
-- 
+- TLS 1.2 and 1.3: https://www.cryptologie.net/article/461/the-9-lives-of-bleichenbachers-cat-new-cache-attacks-on-tls-implementations/
 
 ### Concrete non-crypto example
 
