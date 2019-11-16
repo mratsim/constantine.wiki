@@ -4,6 +4,10 @@ Recent high-profile vulnerabilities in RSA (Cache-bleed), [AES](https://cr.yp.to
 
 Attacks can also allow [decoding of a private encrypted message](https://www.theregister.co.uk/2018/08/21/tls_developers_should_ditch_pseudo_constant_time_crypto_processing/).
 
+### Other examples
+
+- The Trusted Platform Module in all laptop is vulnerable to timing attacks: http://tpm.fail/
+
 ### Concrete non-crypto example
 
 You can read Twitter blogpost of [Silhouette](https://blog.twitter.com/engineering/en_us/topics/insights/2018/twitter_silhouette.html), an innovative side-channel attack that uses timing differences between private and public profile on Twitter to determine your Twitter identity bypassing all Twitter and browsers cookies and cross-site mitigations.
