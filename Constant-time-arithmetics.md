@@ -7,14 +7,13 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
 ### Other examples
 
 - The Trusted Platform Module in all laptop is vulnerable to timing attacks: http://tpm.fail/
+- 
 
 ### Concrete non-crypto example
 
 You can read Twitter blogpost of [Silhouette](https://blog.twitter.com/engineering/en_us/topics/insights/2018/twitter_silhouette.html), an innovative side-channel attack that uses timing differences between private and public profile on Twitter to determine your Twitter identity bypassing all Twitter and browsers cookies and cross-site mitigations.
 
 And another one exploiting the hardware Spectre vulnerability to [read each bit at an arbitrary memory location](http://www.numberworld.org/blogs/2018_6_16_avx_spectre/) in 5 lines of C.
-
-And yet another one on TLS 1.2 and 1.3: https://www.cryptologie.net/article/461/the-9-lives-of-bleichenbachers-cat-new-cache-attacks-on-tls-implementations/
 
 ## Prevention
 
