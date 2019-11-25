@@ -8,6 +8,10 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
 
 - The Trusted Platform Module in all laptop is vulnerable to timing attacks: http://tpm.fail/
 - TLS 1.2 and 1.3: https://www.cryptologie.net/article/461/the-9-lives-of-bleichenbachers-cat-new-cache-attacks-on-tls-implementations/
+- Minerva timing attack: 
+  - https://minerva.crocs.fi.muni.cz/
+  - ethers.js: https://github.com/ethers-io/ethers.js/issues/666
+  - https://github.com/indutny/elliptic/commit/60489415e545efdfd3010ae74b9726facbf08ca8
 
 ### Concrete non-crypto example
 
