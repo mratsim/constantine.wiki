@@ -55,3 +55,18 @@ The following resources gives much more information on challenges, guidelines an
 * [Frama-C](http://blog.frama-c.com/index.php?post/2011/12/31/Do-not-use-AES-in-a-context-where-timing-attacks-are-possible)
 * [Usenix paper - Verifying constant-time implementation](http://haslab.uminho.pt/jba/files/16usenix.pdf)
 * [McBits: fast constant time crypto (Bernstein)](https://cryptojedi.org/papers/mcbits-20130616.pdf)
+
+## Side-note on OS, heap, debuggers
+
+Heap allocation is also very tricky and should be avoided
+
+- Page-fault attack: http://people.eecs.berkeley.edu/~shwetas/publications/pfdefense_asiaccs16.pdf
+- Memory allocators attack: https://arxiv.org/pdf/1903.00503.pdf
+- Memory retention attacks: https://spacetime.dev/memory-retention-attacks
+- Encrypting secret in memory
+  - https://wiki.sei.cmu.edu/confluence/display/c/MEM06-C.+Ensure+that+sensitive+data+is+not+written+out+to+disk
+  - https://spacetime.dev/encrypting-secrets-in-memory
+  - https://github.com/awnumar/memguard
+- Core dump protection
+  - OpenBSD MAP_CONCEAL: https://undeadly.org/cgi?action=article;sid=20190605110020
+  - On Linux madvise + MADV_DONTDUMP
