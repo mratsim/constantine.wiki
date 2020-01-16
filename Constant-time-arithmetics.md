@@ -12,6 +12,7 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
   - https://minerva.crocs.fi.muni.cz/
   - ethers.js: https://github.com/ethers-io/ethers.js/issues/666
   - https://github.com/indutny/elliptic/commit/60489415e545efdfd3010ae74b9726facbf08ca8
+- ROTHNP Modular addition: https://www.nccgroup.trust/us/our-research/technical-advisory-return-of-the-hidden-number-problem/
 
 ### Concrete non-crypto example
 
