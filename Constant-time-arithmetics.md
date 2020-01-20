@@ -56,6 +56,12 @@ The following resources gives much more information on challenges, guidelines an
 * [Frama-C](http://blog.frama-c.com/index.php?post/2011/12/31/Do-not-use-AES-in-a-context-where-timing-attacks-are-possible)
 * [Usenix paper - Verifying constant-time implementation](http://haslab.uminho.pt/jba/files/16usenix.pdf)
 * [McBits: fast constant time crypto (Bernstein)](https://cryptojedi.org/papers/mcbits-20130616.pdf)
+* FaCT, a constant-time programming language: https://github.com/PLSysSec/FaCT
+* [CANAL: A Cache Timing Analysis Framework via LLVM Transformation](https://dl.acm.org/citation.cfm?id=3240485),  Chungha Sung, Brandon Paulsen, Chao Wang, 33rd ACM/IEEE International Conference on Automated Software Engineering (ASE 2018)
+* [Verifying Constant-Time Implementations](https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/almeida),
+Jose Bacelar Almeida, Manuel Barbosa, Gilles Barthe, Francois Dupressoir, Michael Emmi,
+25th USENIX Security Symposium
+(2016)
 
 ## Side-note on OS, heap, debuggers
 
