@@ -59,11 +59,14 @@ The following resources gives much more information on challenges, guidelines an
 * [McBits: fast constant time crypto (Bernstein)](https://cryptojedi.org/papers/mcbits-20130616.pdf)
 * FaCT, a constant-time programming language: https://github.com/PLSysSec/FaCT
 * [CANAL: A Cache Timing Analysis Framework via LLVM Transformation](https://dl.acm.org/citation.cfm?id=3240485),  Chungha Sung, Brandon Paulsen, Chao Wang, 33rd ACM/IEEE International Conference on Automated Software Engineering (ASE 2018)
+  https://github.com/canalcache/canal
 * [Verifying Constant-Time Implementations](https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/almeida),
 Jose Bacelar Almeida, Manuel Barbosa, Gilles Barthe, Francois Dupressoir, Michael Emmi,
 25th USENIX Security Symposium
-(2016)
-
+(2016) https://github.com/imdea-software/verifying-constant-time
+* [Verifying Constant-Time Implementations by Abstract Interpretation](https://hal.inria.fr/hal-01588444/document)
+Sandrine Blazy, David Pichardie, Alix Trieu,
+European Symposium on Research in Computer Security, Sep 2017, Oslo, Norway
 ## Side-note on OS, heap, debuggers
 
 Heap allocation is also very tricky and should be avoided
