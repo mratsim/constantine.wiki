@@ -13,6 +13,9 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
   - ethers.js: https://github.com/ethers-io/ethers.js/issues/666
   - https://github.com/indutny/elliptic/commit/60489415e545efdfd3010ae74b9726facbf08ca8
 - ROTHNP Modular addition: https://www.nccgroup.trust/us/our-research/technical-advisory-return-of-the-hidden-number-problem/
+- MSVC compiler using "optimized" multiplication defeating constant-time implementation and leaking server secrets:
+  - https://research.kudelskisecurity.com/2017/01/16/when-constant-time-source-may-not-save-you/
+  - https://infoscience.epfl.ch/record/223794/files/32_1.pdf
 
 ### Concrete non-crypto example
 
@@ -33,6 +36,8 @@ Even Openssl does not have [full constant time implementation.](https://github.c
 ### Fighting the compiler
 
 We need boolean to implement logic, unfortunately there is no way to prevent compilers to use branches as soon as boolean are involved. So the library cannot use booleans at all and an alternative boolean type must be created.
+
+Compilers may even used "optimized" routines like multiplication that have shortcuts for special operands (all ones or all zeros). This has been exploited to retrieve serve secrets (https://research.kudelskisecurity.com/2017/01/16/when-constant-time-source-may-not-save-you/)
 
 ### Hardware
 
