@@ -39,6 +39,12 @@ We need boolean to implement logic, unfortunately there is no way to prevent com
 
 Compilers may even used "optimized" routines like multiplication that have shortcuts for special operands (all ones or all zeros). This has been exploited to retrieve serve secrets (https://research.kudelskisecurity.com/2017/01/16/when-constant-time-source-may-not-save-you/)
 
+Examples of fighting CLang/LLVM:
+  - https://www.cl.cam.ac.uk/~rja14/Papers/whatyouc-slides.pdf
+  - https://www.cl.cam.ac.uk/~rja14/Papers/whatyouc.pdf
+  - https://github.com/lmrs2/ct_choose
+  - https://github.com/lmrs2/zerostack
+
 ### Hardware
 
 On some hardware, some primitive operations like multiplication are not constant-time. Given the resources we have, we should do constant-time as a best effort.
