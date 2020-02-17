@@ -16,6 +16,11 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
 - MSVC compiler using "optimized" multiplication defeating constant-time implementation and leaking server secrets:
   - https://research.kudelskisecurity.com/2017/01/16/when-constant-time-source-may-not-save-you/
   - https://infoscience.epfl.ch/record/223794/files/32_1.pdf
+- Retrieving 1024 RSA keys in libgcrypt and GPG by analysing modular exponentiation:
+  - https://lwn.net/Articles/727179/
+  - https://www.di.ens.fr/~fouque/pub/ches06.pdf
+  - https://eprint.iacr.org/2017/627.pdf
+  - https://easychair.org/publications/open/fBNC
 
 ### Concrete non-crypto example
 
