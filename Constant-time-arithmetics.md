@@ -22,6 +22,7 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
   - https://eprint.iacr.org/2017/627.pdf
   - https://www.scirp.org/pdf/JCC_2019102810331929.pdf
   - https://easychair.org/publications/open/fBNC
+- Attacking embedded ECC implementations through cmov side channels: https://eprint.iacr.org/2016/923
 
 ### Concrete non-crypto example
 
