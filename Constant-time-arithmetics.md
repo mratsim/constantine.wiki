@@ -24,7 +24,7 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
   - https://easychair.org/publications/open/fBNC
 - Attacking embedded ECC implementations through cmov side channels: https://eprint.iacr.org/2016/923
 
-### Attacks and counter attacks
+### Attacks and counter-defences
 - Side-Channel Attacks on Blinded Scalar Multiplications Revisited
   Thomas Roche, Laurent Imbert, Victor Lomné
   https://eprint.iacr.org/2019/1220
