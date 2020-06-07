@@ -25,12 +25,12 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
 - Attacking embedded ECC implementations through cmov side channels: https://eprint.iacr.org/2016/923
 
 ### Attacks and counter-defences
-- Side-Channel Attacks on Blinded Scalar Multiplications Revisited
-  Thomas Roche, Laurent Imbert, Victor Lomné
+- Side-Channel Attacks on Blinded Scalar Multiplications Revisited\
+  Thomas Roche, Laurent Imbert, Victor Lomné\
   https://eprint.iacr.org/2019/1220
 
-- One Trace Is All It Takes: Machine Learning-Based Side-Channel Attack on EdDSA
-  Léo Weissbart, Stjepan Picek, Lejla Batina, 2019
+- One Trace Is All It Takes: Machine Learning-Based Side-Channel Attack on EdDSA\
+  Léo Weissbart, Stjepan Picek, Lejla Batina, 2019\
   https://eprint.iacr.org/2019/358
 
 - Survey for Performance & Security Problems of Passive Side-channel Attacks     Countermeasures in ECC\
@@ -65,7 +65,7 @@ We need boolean to implement logic, unfortunately there is no way to prevent com
 
 Compilers may even used "optimized" routines like multiplication that have shortcuts for special operands (all ones or all zeros). This has been exploited to retrieve serve secrets (https://research.kudelskisecurity.com/2017/01/16/when-constant-time-source-may-not-save-you/)
 
-Examples of fighting CLang/LLVM:
+Examples of fighting Clang/LLVM:
   - https://www.cl.cam.ac.uk/~rja14/Papers/whatyouc-slides.pdf
   - https://www.cl.cam.ac.uk/~rja14/Papers/whatyouc.pdf
   - https://github.com/lmrs2/ct_choose
