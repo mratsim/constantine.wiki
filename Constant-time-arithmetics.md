@@ -24,6 +24,25 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
   - https://easychair.org/publications/open/fBNC
 - Attacking embedded ECC implementations through cmov side channels: https://eprint.iacr.org/2016/923
 
+### Attacks and counter attacks
+- Side-Channel Attacks on Blinded Scalar Multiplications Revisited
+  Thomas Roche, Laurent Imbert, Victor Lomné
+  https://eprint.iacr.org/2019/1220
+
+- One Trace Is All It Takes: Machine Learning-Based Side-Channel Attack on EdDSA
+  Léo Weissbart, Stjepan Picek, Lejla Batina, 2019
+  https://eprint.iacr.org/2019/358
+
+- Survey for Performance & Security Problems of Passive Side-channel Attacks     Countermeasures in ECC\
+  Rodrigo Abarúa, Claudio Valencia, and Julio López, 2019\
+  https://eprint.iacr.org/2019/010
+- Remote Timing Attacks are Still Practical\
+  Billy Bob Brumley and Nicola Tuveri\
+  https://eprint.iacr.org/2011/232
+- State-of-the-art of secure ECC implementations:a survey on known side-channel attacks and countermeasures\
+  Junfeng Fan,XuGuo, Elke De Mulder, Patrick Schaumont, Bart Preneel and Ingrid Verbauwhede, 2010
+  https://www.esat.kuleuven.be/cosic/publications/article-1461.pdf
+
 ### Concrete non-crypto example
 
 You can read Twitter blogpost of [Silhouette](https://blog.twitter.com/engineering/en_us/topics/insights/2018/twitter_silhouette.html), an innovative side-channel attack that uses timing differences between private and public profile on Twitter to determine your Twitter identity bypassing all Twitter and browsers cookies and cross-site mitigations.
