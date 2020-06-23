@@ -5,7 +5,7 @@ Recent high-profile vulnerabilities in RSA (Cache-bleed), [AES](https://cr.yp.to
 Attacks can also allow [decoding of a private encrypted message](https://www.theregister.co.uk/2018/08/21/tls_developers_should_ditch_pseudo_constant_time_crypto_processing/).
 
 ### Other examples
-
+- Retrieving WPA3 passwords: https://wpa3.mathyvanhoef.com/
 - The Trusted Platform Module in all laptop is vulnerable to timing attacks: http://tpm.fail/
 - TLS 1.2 and 1.3: https://www.cryptologie.net/article/461/the-9-lives-of-bleichenbachers-cat-new-cache-attacks-on-tls-implementations/
 - Minerva timing attack: 
@@ -104,6 +104,12 @@ Jose Bacelar Almeida, Manuel Barbosa, Gilles Barthe, Francois Dupressoir, Michae
 * [Verifying Constant-Time Implementations by Abstract Interpretation](https://hal.inria.fr/hal-01588444/document)
 Sandrine Blazy, David Pichardie, Alix Trieu,
 European Symposium on Research in Computer Security, Sep 2017, Oslo, Norway
+
+* : A Framework for Finding Side Channels in Binaries 
+ 
+ https://arxiv.org/abs/1808.05575
+  https://github.com/UzL-ITS/Microwalk 
+
 ## Side-note on OS, heap, debuggers
 
 Heap allocation is also very tricky and should be avoided
