@@ -23,6 +23,7 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
   - https://www.scirp.org/pdf/JCC_2019102810331929.pdf
   - https://easychair.org/publications/open/fBNC
 - Attacking embedded ECC implementations through cmov side channels: https://eprint.iacr.org/2016/923
+- Attacking Intel SGX Secure Enclave via the builtin thermometer https://arstechnica.com/information-technology/2020/11/intel-sgx-defeated-yet-again-this-time-thanks-to-on-chip-power-meter/
 
 ### Attacks and counter-defences
 - Side-Channel Attacks on Blinded Scalar Multiplications Revisited\
