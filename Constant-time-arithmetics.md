@@ -37,9 +37,15 @@ Attacks can also allow [decoding of a private encrypted message](https://www.the
 - Survey for Performance & Security Problems of Passive Side-channel Attacks     Countermeasures in ECC\
   Rodrigo Abarúa, Claudio Valencia, and Julio López, 2019\
   https://eprint.iacr.org/2019/010
+
+- One&Done: A Single-Decryption EM-Based Attack on OpenSSL’s Constant-Time Blinded RSA\
+  Monjur Alam, Haider Adnan Khan, Moumita Dey, Nishith Sinha, Robert Callan, Alenka Zajic, and Milos Prvulovic\
+  https://www.usenix.org/conference/usenixsecurity18/presentation/alam
+
 - Remote Timing Attacks are Still Practical\
   Billy Bob Brumley and Nicola Tuveri\
   https://eprint.iacr.org/2011/232
+
 - State-of-the-art of secure ECC implementations:a survey on known side-channel attacks and countermeasures\
   Junfeng Fan,XuGuo, Elke De Mulder, Patrick Schaumont, Bart Preneel and Ingrid Verbauwhede, 2010
   https://www.esat.kuleuven.be/cosic/publications/article-1461.pdf
